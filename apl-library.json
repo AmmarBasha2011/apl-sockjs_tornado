@@ -1,20 +1,20 @@
 {
-  "name": "sockjs_tornado",
-  "package": "sockjs-tornado",
-  "version": "1.0.0",
-  "title": "مكتبة sockjs_tornado — مكتبة sockjs للغة APL للغة APL",
-  "description": "مكتبة sockjs للغة APL. كلمات عربية للغة APL تلف حزمة sockjs.",
-  "entry": "sockjs_tornado_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sockjs-tornado"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sockjs_tornado"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sockjs_tornado"
+ "name": "sockjs_tornado",
+ "package": "sockjs-tornado",
+ "version": "1.0.0",
+ "title": "مكتبة sockjs_tornado للغة APL",
+ "description": "مكتبة sockjs للغة APL. كلمات عربية للغة APL تلف حزمة sockjs.",
+ "entry": "sockjs_tornado_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sockjs-tornado"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sockjs_tornado"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sockjs_tornado"
 }
